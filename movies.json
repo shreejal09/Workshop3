@@ -1,0 +1,58 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "4",
+      "title": "fight club",
+      "year": 2006,
+      "genre": "thriller"
+    },
+    {
+      "id": "5",
+      "title": "dsad",
+      "genre": "asdas",
+      "year": 1
+    },
+    {
+      "id": "6",
+      "title": "it",
+      "year": 2016,
+      "genre": "horror"
+    },
+    {
+      "id": "7",
+      "title": "iron man 3",
+      "genre": "action",
+      "year": 2018
+    },
+    {
+      "id": "eb74",
+      "title": "Dead Poets Society",
+      "genre": "Sociology",
+      "year": 1990
+    },
+    {
+      "id": "2d7a",
+      "title": "Avenger Endgame",
+      "year": 2018,
+      "genre": "Action"
+    }
+  ]
+}
